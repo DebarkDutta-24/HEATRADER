@@ -1,0 +1,10 @@
+{
+  "n_rows": 12100,
+  "n_features": 22,
+  "best_regressor": "Random Forest",
+  "best_regressor_rmse": 0.957,
+  "best_regressor_r2": 0.9766,
+  "best_classifier": "Logistic Regression",
+  "best_classifier_accuracy": 0.8,
+  "best_classifier_f1": 0.8002
+}

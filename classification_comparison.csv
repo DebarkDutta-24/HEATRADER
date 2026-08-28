@@ -1,0 +1,4 @@
+model,Accuracy,F1_macro,Precision_macro,Recall_macro,train_time_s
+Logistic Regression,0.8,0.8002,0.8038,0.8,0.45
+Random Forest,0.7988,0.7989,0.8026,0.7988,2.79
+XGBoost,0.7942,0.7945,0.7979,0.7942,7.06

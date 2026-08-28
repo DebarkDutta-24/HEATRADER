@@ -1,0 +1,24 @@
+# HeatRadar - Urban Heat Island Prediction & Risk Assessment (Worldwide)
+# Tested with Python 3.12. Install with:
+#   pip install -r requirements.txt --break-system-packages   (Linux, externally-managed envs)
+#   pip install -r requirements.txt                            (most other setups / virtualenvs)
+
+numpy==2.4.4
+pandas==3.0.2
+scikit-learn==1.8.0
+xgboost==3.4.1
+shap==0.52.0
+statsmodels==0.14.6
+matplotlib==3.10.8
+seaborn==0.13.2
+joblib==1.5.3
+requests==2.33.1
+
+# Dashboard & mapping
+streamlit==1.62.0
+streamlit-folium==0.27.4
+folium==0.20.0
+plotly==6.9.0
+
+# Testing
+pytest==9.1.1
